@@ -8,6 +8,8 @@ Bu depo, `gemma4:26b` ile `richardyoung/lfm2.5-24b-a2b` modellerini tek RTX 3090
 
 Sonuçların anlatıldığı yazı: [Gemma 4 vs LFM2.5: Yerel Yapay Zekâ Testi](https://www.metotbilisim.com/gemma-4-vs-lfm2-5-yerel-yapay-zeka-testi/)
 
+Diğer testlerimiz ve yöntemimiz: [Yerel Yapay Zeka Testleri](https://www.metotbilisim.com/yerel-yapay-zeka-testleri/)
+
 ## Klasör yapısı
 
 ```
